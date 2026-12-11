@@ -24,7 +24,7 @@ Pour chaque partie, vos points sont calculés à partir de ce barème ci-dessous
 
 L'avancée du MOOC est à rendre sous forme de capture d'écran du tableau de progression avec votre nom apparent. **Date limite de rendu : 15/01/2027 à 12h**. Capture d'écran à envoyer par mail.
 
-![Exemple de rendu avec le nom apparent au dessus de l'image et la progression sur les parties concernées](./screenshot.png).
+![Exemple de rendu avec le nom apparent au dessus de l'image et la progression sur les parties concernées](./img/screenshot.png).
 
 ## Le projet
 
